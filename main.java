@@ -15,9 +15,9 @@ public class Main {
             }
         }
         if (attendance >= 70 && goodGrades) {
-            System.out.println("Student receives a scholarship!");
+            System.out.println("Student receives a scholarship!))))))))))))))))");
         } else {
-            System.out.println("Student does not receive a scholarship.");
+            System.out.println("Student does not receive a scholarship.(((((((((((((((((((");
         }
         input.close();
     }
